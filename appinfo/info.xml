@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<info xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://apps.nextcloud.com/schema/apps/info.xsd">
+    <id>cbz_thumbnailer</id>
+    <name>CBZ Thumbnailer (Imaginary Edition)</name>
+    <summary>Preview provider for CBZ comic books using Imaginary</summary>
+    <description>Generates thumbnails for CBZ comic book archives, offloading the image scaling to the Imaginary microservice.</description>
+    <version>1.1.0</version>
+    <licence>agpl</licence>
+    <author>Admin</author>
+    <namespace>CbzThumbnailer</namespace>
+    <dependencies>
+        <nextcloud min-version="28" max-version="35" />
+    </dependencies>
+</info>
